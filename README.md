@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="签名工具图标.png" width="120" alt="透明签名工具图标">
-</p>
-
 <h1 align="center">透明签名工具</h1>
 
 <p align="center">
